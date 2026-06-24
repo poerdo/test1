@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MASTERY | Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600&amp;family=IBM+Plex+Serif&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#ffb2b8",
+                    "subtle-ash": "#191c21",
+                    "primary-fixed-dim": "#ffb2b8",
+                    "on-tertiary-fixed": "#231b00",
+                    "pitch-black": "#000000",
+                    "iron-gray": "#43454c",
+                    "surface-dim": "#121316",
+                    "light-steel": "#d4d5d9",
+                    "surface-container": "#1e2022",
+                    "charcoal-canvas": "#222326",
+                    "on-tertiary-fixed-variant": "#564500",
+                    "surface-bright": "#38393c",
+                    "surface-container-high": "#292a2d",
+                    "surface": "#121316",
+                    "on-error-container": "#ffdad6",
+                    "primary-container": "#e32652",
+                    "on-primary-fixed-variant": "#91002c",
+                    "graphite-base": "#0d0d0e",
+                    "surface-container-highest": "#343538",
+                    "tertiary-fixed": "#fce18b",
+                    "on-primary-container": "#ffffff",
+                    "on-background": "#e3e2e6",
+                    "error-container": "#93000a",
+                    "inverse-surface": "#e3e2e6",
+                    "action-raspberry": "#e32652",
+                    "surface-container-lowest": "#0d0e11",
+                    "surface-variant": "#343538",
+                    "surface-tint": "#ffb2b8",
+                    "secondary-container": "#d0f100",
+                    "inverse-on-surface": "#2f3033",
+                    "on-tertiary-container": "#4e3e00",
+                    "outline": "#ab888a",
+                    "tertiary-container": "#c3aa5a",
+                    "tertiary-fixed-dim": "#dfc572",
+                    "error": "#ffb4ab",
+                    "ghostly-gray": "#f4f4f5",
+                    "tertiary": "#dfc573",
+                    "secondary-fixed-dim": "#b6d300",
+                    "primary-fixed": "#ffdadb",
+                    "on-surface": "#e3e2e6",
+                    "on-error": "#690005",
+                    "outline-variant": "#5b3f41",
+                    "interactive-lime": "#dcff00",
+                    "secondary-fixed": "#d0f100",
+                    "silver-mist": "#9ea0a9",
+                    "on-secondary-fixed-variant": "#404c00",
+                    "highlight-gold": "#eed37f",
+                    "on-primary-fixed": "#40000f",
+                    "secondary": "#ffffff",
+                    "on-surface-variant": "#e4bdbf",
+                    "on-secondary": "#2c3400",
+                    "deep-slate": "#272c33",
+                    "inverse-primary": "#be003d",
+                    "on-primary": "#67001d",
+                    "background": "#121316",
+                    "surface-container-low": "#1a1b1e",
+                    "on-secondary-fixed": "#181e00",
+                    "on-tertiary": "#3c2f00",
+                    "on-secondary-container": "#5c6b00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "unit": "4px",
+                    "section-gap": "64px",
+                    "xxl": "48px",
+                    "xl": "32px",
+                    "layout-margin": "48px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "display-lg": ["Anton"],
+                    "accent-serif": ["IBM Plex Serif"],
+                    "display-xl": ["Anton"],
+                    "body-sm": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-lg-mobile": ["Anton"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["22px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "42px", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "58px", "letterSpacing": "-0.03em", "fontWeight": "400"}],
+                    "accent-serif": ["64px", {"lineHeight": "70px", "fontWeight": "400"}],
+                    "display-xl": ["80px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #121316;
+            color: #e3e2e6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            backdrop-filter: blur(12px);
+            background: rgba(0, 0, 0, 0.85);
+        }
+        .instructor-card-shadow {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+        }
+        .sohne-substitute {
+            font-family: 'Anton', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-layout-margin h-20 z-50 bg-pitch-black border-b border-iron-gray">
+<div class="flex items-center gap-12">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tighter">MASTERY</span></a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-secondary font-bold hover:text-secondary transition-colors" href="javascript:void(0)"href="library.html">Library</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="class-detail.html">Classes</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="instructor-detail.html">Instructors</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)">Enterprise</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-action-raspberry text-on-primary-container px-6 py-2 rounded-lg font-label-md transition-all active:opacity-80"onclick="window.location.href='membership-plans.html'">Join Now</button>
+<span class="material-symbols-outlined text-silver-mist cursor-pointer hover:text-white transition-colors" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="pt-32 pb-section-gap">
+<!-- Header & Horizontal Filter -->
+<header class="px-layout-margin mb-12">
+<h1 class="font-display-xl text-display-xl mb-8 leading-none">LIBRARY</h1>
+<div class="flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+<button class="flex-shrink-0 bg-action-raspberry text-white px-8 py-3 rounded-full font-label-md border border-action-raspberry">All Classes</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Cooking</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Photography</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Writing</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Science</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Design</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Business</button>
+<button class="flex-shrink-0 bg-graphite-base text-silver-mist px-8 py-3 rounded-full font-label-md border border-iron-gray hover:text-white hover:border-white transition-all">Music</button>
+</div>
+</header>
+<!-- Bento Featured Section -->
+<section class="px-layout-margin mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter h-auto md:h-[600px]">
+<!-- Featured Main -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl bg-charcoal-canvas">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="A professional world-class chef in a minimalist, high-contrast black kitchen environment, preparing a vibrant vegetable dish. The lighting is cinematic and focused, with deep shadows and sharp highlights reflecting the Midnight Stage Presence aesthetic. The chef wears a clean white coat against the charcoal canvas background, creating a high-authority and sophisticated visual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQKfvxOtnJ_KeSpEa0En5ndqY3wwlz4g9Yg0xXnmXHpB371TthX0Wgtx1T0u-XOJAx-a-VxUQhbKqsp7iiwJ8UCj7Oxc1sDD6mtlpUyWV6XlA5uoEImiFGJPEz966t-K5AaPOO2grpQWPsRsUmQsuvQFF9Rdmh5yy-_o2WY4e-Ho6abRrWpt-Av38WBL8EUbQo1yUiOpUR-gC7yi_U06pw46PSdZXlUl4ZPnEk-cfoW1FYRdU3wRJiKaF_IA81mMPdEDGC86TXm5FS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-pitch-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10">
+<span class="inline-block px-3 py-1 bg-action-raspberry text-white font-label-md rounded mb-4">COOKING</span>
+<h2 class="sohne-substitute text-white text-5xl mb-2">Modern Culinary Arts</h2>
+<p class="text-silver-mist font-body-md">with Thomas Keller</p>
+</div>
+</div>
+<!-- Featured Secondary Upper -->
+<div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="relative group overflow-hidden rounded-xl bg-charcoal-canvas h-full min-h-[280px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-90" data-alt="A professional photographer working in a dark studio setting with a vintage Hasselblad camera. The scene is illuminated by a single softbox, creating dramatic Rembrandt lighting. The overall mood is focused and artistic, utilizing deep blacks and silver mist tones to convey mastery and expertise in the field of visual arts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiL5JbhZW1B1py99WV9oGqLsCJL1QxZ6TZrT2fR99xQCpC_HBBJ03knPwP_M_SDeu8nQ98lAuwphWZmXHv5K4Q7k7655rL5J0okRbnd1uJeijPk9d1LUcrIyVm6JVy50hMFe9lXwxNT-qX_C7Rpn0kkfHe1KHtvW9AYQ9jaqPD6eA7kpcRcxIevKANNFkTqn0Bd2WkQFbvOFXqwtq2AOYteq9EYy36M-UnARlnlnJsPzja5CUD5UJQe_ZXa9s4RhJ4TsxWSk_Nw9SF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-pitch-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block px-2 py-0.5 bg-action-raspberry text-white font-label-md rounded mb-2">PHOTOGRAPHY</span>
+<h3 class="sohne-substitute text-white text-2xl">The Decisive Moment</h3>
+<p class="text-silver-mist font-body-sm">with Annie Leibovitz</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl bg-charcoal-canvas h-full min-h-[280px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-90" data-alt="A close-up shot of a fountain pen resting on a handwritten manuscript in a dim, atmospheric library room. The focus is sharp on the metallic nib of the pen, with a warm, amber glow from a desk lamp creating a sense of intimate intellectual pursuit. The background features blurred bookshelves in dark charcoal tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOeVaZMwO8PjsFX7bnohWU7dx4DSjIuPJsYYgVrWl65U6CJGp7aGZW3HVsu12GFsjEY-i0A95bgZJWxX9__c3zJuTHAG__YY3tapCwX1vX-dx3OfJyDLxe_F-N0CIdSstczlOJCGBYDY7oDzngCswUAimR5DnpzPijDhnB8mTWcXxFMj9KYqHjIRW6JxhuzHb-Dc7tPy7l7UE0dHUqqe6U83Jq_ie9sue0-5l3sh6ZnWiyLT3-pM2St4Jd2vXfudN5BqyXqcYZKhSO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-pitch-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block px-2 py-0.5 bg-action-raspberry text-white font-label-md rounded mb-2">WRITING</span>
+<h3 class="sohne-substitute text-white text-2xl">Crafting Narrative</h3>
+<p class="text-silver-mist font-body-sm">with Salman Rushdie</p>
+</div>
+</div>
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl bg-charcoal-canvas min-h-[280px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-90" data-alt="A scientist standing in a futuristic laboratory filled with holographic data displays and high-tech equipment. The lighting is dominated by cool blue and electric lime neon accents against a dark, graphite base environment. The scientist is depicted in a moment of discovery, looking intensely at a specimen under a microscope." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgTMLlbJzgj0YVCkJaX-sxZ55g-AcDPp-KrTfWMNrM_4E8zmKUFLnXHdPzTTn7EchSMWecvkBgYtpZRjLk-Oz6DmuJkT9_Ijb0_G4BYF_fgZGW6Sbt6Iv2LE-LB1zwjb4vxzNuBkA57uS2Zl0xMtqRP0e09r5rLVQ9qR2Gkh1cp-vm7tLIi_KBVDsxlppuFd56E5oWw3rXJhPUBC57QzyXmrEC_TBpImRujEFn8Pf-FqAqP6NRISe0LK8L99vGpV935RODfCMD_XXY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-pitch-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="inline-block px-2 py-0.5 bg-action-raspberry text-white font-label-md rounded mb-2">SCIENCE</span>
+<h3 class="sohne-substitute text-white text-3xl">Cosmic Exploration</h3>
+<p class="text-silver-mist font-body-sm">with Neil deGrasse Tyson</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Course Grid Section -->
+<section class="px-layout-margin mb-section-gap">
+<div class="flex justify-between items-end mb-10">
+<h2 class="font-headline-lg text-headline-lg">Trending Classes</h2>
+<a class="text-action-raspberry font-label-md flex items-center gap-2 group" href="javascript:void(0)">
+                    View All <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-charcoal-canvas mb-4 relative instructor-card-shadow">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A sophisticated portrait of a female interior designer in a high-end, minimalist studio. She is surrounded by architectural models and premium fabric swatches. The lighting is soft but directed, highlighting her professional authority. The color palette consists of deep slate, whites, and subtle iron grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMCn4K8QPofjRrnCTkuSM3d6Gl1SEzP9yn-IVRor_l-vizONyMsuEb9OA0ly1fGsntXiwpCZZpgGarBq0-CVjfHwEKM0N7flWzA_SVX13eqIJpxb0Xq_BelAOatvpXes5GQB51Z_nzhTyFTNXtSUPdzB7zUJAmoSCOnJ8OJfCvNZIeoyUw7y3W9SP7khY5NidZwmmhZCAll3DWS854IAzgBx7-WYzCNMRj_FMhsBpbhTAnZR7wKRwskZg7OL6RJLysLXO6P-udu6RU"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-action-raspberry text-white text-[10px] font-bold rounded uppercase tracking-wider">Design</span>
+</div>
+</div>
+<h3 class="sohne-substitute text-white text-xl leading-tight mb-1">Interior Architecture</h3>
+<p class="text-silver-mist text-body-sm">Kelly Wearstler</p>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-charcoal-canvas mb-4 relative instructor-card-shadow">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A world-renowned pianist performing on a glossy black concert grand piano in a grand hall. The stage is dark, with a single spotlight illuminating the musician and the keys. The atmospheric tension is palpable, rendered with deep pitch-black backgrounds and brilliant white highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGAQLpNb-DmCAKETe50osx_oED_AtWry-dQHhIqIKrJnG9dZxleUlWl6_VDW_Q4yj-d8G5xk7cQuABb4RADvrvRQjLrH8AqqacXD4dww9uU3lAKYYpju2uD1yArlwzX3JM4I2SV6__uYr__D0rJ_e1oW1JU_0TkUUZF29UplZZIvaUN9_N1-BUS_8K7LBaswLlj8Ik3M6EO76X5nXT-w6-5tbIPHJz60zhYi5lwDbDhITlavTZ1VeM9RSqro7FhChwiM1v0c2RKnqv"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-action-raspberry text-white text-[10px] font-bold rounded uppercase tracking-wider">Music</span>
+</div>
+</div>
+<h3 class="sohne-substitute text-white text-xl leading-tight mb-1">Performance Mastery</h3>
+<p class="text-silver-mist text-body-sm">Lang Lang</p>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-charcoal-canvas mb-4 relative instructor-card-shadow">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A dynamic corporate leader addressing a team in a sleek, glass-walled boardroom at night. City lights glitter in the background through the window. The executive is dressed in a sharp black suit, conveying power and modern business authority. Cinematic high-contrast lighting is used throughout the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvj1eyIQkIFKdvtP_F-ypI42XiKf4hKZRrcHlpcGnnhNblsrxqXkHwrYgZbRPPLWDA0em7saixaUYg2JiWlhOp0z7SpazETVFLIb44zGHHW5egAWA3_4jWYME9N-N209EMJAh_B2zY_PDWv3bvSLir0IPJVcK4BSDM3BKsLi1msc-gA3jMUotW-We-enZlbgmkqCw94DyfLO8JzPZ91llTKWI7V5enanrxPqC1O5DY5dsMruU1hfwkVPt1oDlccyfhyL1laPHcGyGx"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-action-raspberry text-white text-[10px] font-bold rounded uppercase tracking-wider">Business</span>
+</div>
+</div>
+<h3 class="sohne-substitute text-white text-xl leading-tight mb-1">Strategic Leadership</h3>
+<p class="text-silver-mist text-body-sm">Bob Iger</p>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-charcoal-canvas mb-4 relative instructor-card-shadow">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A master software architect working in a dimly lit tech hub with multiple glowing monitors reflecting on their face. The code on the screens provides the primary light source in vibrant electric lime and primary pink tones. The environment is dense with graphite-base tech hardware and modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXckbsKTzjshqWYaPqX0vFbNmse3XZT3_JUE6_aL7ECDLWFHIwKVPaT6Q-uM5bWWqXpZVZ2wCt2VXlrCb5abMw9y9izPqfuGXhxN_3cZu70tmx-szCmHdtSQ1EOFcthBxCD7YkmUbx5F8bTpxhy1xT9JrOrrxDkdj5R2bZbMu35yP3tSvyCElN01N9f-KWxdTx3nlaYdQfEhYjw0CBcQolcdHeGnGU2S66eAuajg0XP0ZLqbT0W2YWCG0_78KCyOL-heVnhhH5Kgka"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-action-raspberry text-white text-[10px] font-bold rounded uppercase tracking-wider">Tech</span>
+</div>
+</div>
+<h3 class="sohne-substitute text-white text-xl leading-tight mb-1">Architectural Thinking</h3>
+<p class="text-silver-mist text-body-sm">John Carmack</p>
+</div>
+</div>
+</section>
+<!-- Newsletter Subscription Module -->
+<section class="px-layout-margin">
+<div class="bg-deep-slate p-12 md:p-24 rounded-2xl flex flex-col items-center text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-4 text-white max-w-4xl">UNLOCK YOUR HIGHEST POTENTIAL</h2>
+<p class="text-silver-mist text-body-lg mb-10 max-w-2xl">Get early access to new instructors, limited-edition course materials, and exclusive platform updates.</p>
+<div class="w-full max-w-lg flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-transparent border-b border-white py-4 px-2 focus:outline-none focus:border-action-raspberry transition-colors text-white placeholder-silver-mist font-body-md" placeholder="Email Address" type="email"/>
+<button class="bg-white text-pitch-black px-10 py-4 font-label-md transition-all hover:bg-action-raspberry hover:text-white active:scale-95 duration-150">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-charcoal-canvas pt-xxl pb-xl px-layout-margin w-full">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile text-on-surface mb-8 md:mb-0">MASTERY</span></a>
+<div class="grid grid-cols-2 md:flex gap-12 text-silver-mist font-body-sm">
+<a class="hover:text-action-raspberry transition-colors" href="javascript:void(0)">Terms of Service</a>
+<a class="hover:text-action-raspberry transition-colors" href="javascript:void(0)">Privacy Policy</a>
+<a class="hover:text-action-raspberry transition-colors" href="javascript:void(0)">Help Center</a>
+<a class="hover:text-action-raspberry transition-colors" href="javascript:void(0)">Support</a>
+</div>
+</div>
+<div class="border-t border-iron-gray pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-silver-mist font-body-sm">© 2024 Mastery Platform. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-silver-mist hover:text-action-raspberry cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-silver-mist hover:text-action-raspberry cursor-pointer" data-icon="language">language</span>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for horizontal scroll
+        const scrollContainer = document.querySelector('.overflow-x-auto');
+        if (scrollContainer) {
+            scrollContainer.addEventListener('wheel', (evt) => {
+                evt.preventDefault();
+                scrollContainer.scrollLeft += evt.deltaY;
+            });
+        }
+
+        // Active state toggling for filter buttons
+        const filterButtons = document.querySelectorAll('.overflow-x-auto button');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-action-raspberry', 'text-white', 'border-action-raspberry');
+                    b.classList.add('bg-graphite-base', 'text-silver-mist', 'border-iron-gray');
+                });
+                btn.classList.add('bg-action-raspberry', 'text-white', 'border-action-raspberry');
+                btn.classList.remove('bg-graphite-base', 'text-silver-mist', 'border-iron-gray');
+            });
+        });
+    </script>
+</body></html>

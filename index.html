@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MASTERY | Learn From The Best</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;family=IBM+Plex+Serif&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#e4bdbf",
+                    "deep-slate": "#272c33",
+                    "pitch-black": "#000000",
+                    "on-tertiary-fixed-variant": "#564500",
+                    "surface": "#121316",
+                    "on-secondary-fixed": "#181e00",
+                    "surface-container-highest": "#343538",
+                    "graphite-base": "#0d0d0e",
+                    "tertiary-fixed-dim": "#dfc572",
+                    "on-tertiary-fixed": "#231b00",
+                    "iron-gray": "#43454c",
+                    "primary-fixed": "#ffdadb",
+                    "error": "#ffb4ab",
+                    "surface-container-high": "#292a2d",
+                    "primary-fixed-dim": "#ffb2b8",
+                    "primary": "#ffb2b8",
+                    "subtle-ash": "#191c21",
+                    "surface-tint": "#ffb2b8",
+                    "inverse-surface": "#e3e2e6",
+                    "on-error": "#690005",
+                    "action-raspberry": "#e32652",
+                    "background": "#121316",
+                    "secondary-container": "#d0f100",
+                    "tertiary": "#dfc573",
+                    "secondary-fixed": "#d0f100",
+                    "surface-container-lowest": "#0d0e11",
+                    "on-primary-fixed-variant": "#91002c",
+                    "inverse-on-surface": "#2f3033",
+                    "on-primary-fixed": "#40000f",
+                    "highlight-gold": "#eed37f",
+                    "error-container": "#93000a",
+                    "on-primary": "#67001d",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-low": "#1a1b1e",
+                    "on-secondary-container": "#5c6b00",
+                    "light-steel": "#d4d5d9",
+                    "secondary": "#ffffff",
+                    "surface-bright": "#38393c",
+                    "on-surface": "#e3e2e6",
+                    "on-secondary": "#2c3400",
+                    "inverse-primary": "#be003d",
+                    "interactive-lime": "#dcff00",
+                    "on-tertiary-container": "#4e3e00",
+                    "tertiary-fixed": "#fce18b",
+                    "primary-container": "#e32652",
+                    "tertiary-container": "#c3aa5a",
+                    "secondary-fixed-dim": "#b6d300",
+                    "on-background": "#e32652",
+                    "silver-mist": "#9ea0a9",
+                    "ghostly-gray": "#f4f4f5",
+                    "on-error-container": "#ffdad6",
+                    "outline-variant": "#5b3f41",
+                    "surface-dim": "#121316",
+                    "surface-variant": "#343538",
+                    "on-tertiary": "#3c2f00",
+                    "surface-container": "#1e2022",
+                    "outline": "#ab888a",
+                    "charcoal-canvas": "#222326",
+                    "on-secondary-fixed-variant": "#404c00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "64px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "md": "16px",
+                    "unit": "4px",
+                    "xxl": "48px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "layout-margin": "48px"
+            },
+            "fontFamily": {
+                    "accent-serif": ["IBM Plex Serif"],
+                    "label-md": ["Inter"],
+                    "display-lg-mobile": ["Anton"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-xl": ["Anton"],
+                    "display-lg": ["Anton"],
+                    "body-md": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "accent-serif": ["64px", {"lineHeight": "70px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "display-xl": ["80px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "58px", "letterSpacing": "-0.03em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-sm": ["22px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "42px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #e3e2e6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .inset-shadow-hover:hover {
+            box-shadow: inset 0 0 0 2px #43454c;
+        }
+        .inset-shadow-focus:focus {
+            box-shadow: inset 0 0 0 2px #949aa4;
+            outline: none;
+        }
+        /* Custom Scrollbar for Carousel */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-action-raspberry selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-layout-margin h-20 z-50 bg-pitch-black border-b border-iron-gray">
+<div class="flex items-center gap-xl">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tighter">MASTERY</span></a>
+<div class="hidden md:flex gap-lg">
+<a class="font-label-md text-label-md text-secondary font-bold hover:text-secondary transition-colors" href="javascript:void(0)"href="library.html">Library</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="class-detail.html">Classes</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="instructor-detail.html">Instructors</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)">Enterprise</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-silver-mist hover:text-secondary transition-colors">account_circle</button>
+<button class="bg-action-raspberry text-on-primary-container px-lg py-sm rounded-lg font-label-md text-label-md Active: opacity-80 transition-opacity"onclick="window.location.href='membership-plans.html'">Join Now</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-pitch-black">
+<div class="container mx-auto px-layout-margin grid grid-cols-1 lg:grid-cols-2 gap-xl items-center z-10">
+<div class="max-w-2xl">
+<h1 class="font-display-xl text-display-xl text-white mb-lg leading-none">
+                    LEARN FROM THE BEST
+                </h1>
+<p class="font-body-lg text-body-lg text-silver-mist mb-xl">
+                    Unlock access to the world’s most brilliant minds. Stream cinematic lessons that bridge the gap between inspiration and mastery.
+                </p>
+<button class="bg-action-raspberry text-white px-xl py-lg rounded-lg font-label-md text-label-md hover:scale-105 transition-transform duration-300">
+                    GET STARTED
+                </button>
+</div>
+<div class="relative h-[600px] lg:h-[800px] w-full flex justify-end">
+<img alt="Instructor Portrait" class="h-full object-cover grayscale brightness-75 hover:grayscale-0 transition-all duration-700 ease-in-out mask-gradient" data-alt="A dramatic, high-contrast portrait of a world-renowned creative instructor against a deep black background. The lighting is low-key and atmospheric, highlighting the details of their expression and attire with professional cinematic quality. The overall aesthetic is luxurious and authoritative, reflecting a premium educational brand in pitch black and dark charcoal tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJV27ILnqdkbd9HBlqTbnCm52ovRgG86PaKDVfWkV5w1FPHx-uYyHPfdi10uol5Zgu6H4iJyyqQYDFxiMOqGS28T_ACa8ayDjQZ426PysdNFA4kXv_1P-hYy19ZnSUdeCChgbjqujl-CnBpLJorT1WNzSk8tP9LyzqAwETyvmLN7hqPc3x9-IcgAg7kY7QNLpFvSULpfTGxSltj0RL8J1IRXkaaq2MYUrVDHR63Q8U042MmwyU_PZvBmLT1r4LQxX73P-8Wi_Z-bY"/>
+<div class="absolute bottom-12 right-0 bg-charcoal-canvas/80 backdrop-blur-md p-lg border border-iron-gray rounded-lg">
+<p class="font-label-md text-label-md text-action-raspberry uppercase tracking-widest mb-xs">Featured Instructor</p>
+<p class="font-headline-sm text-headline-sm text-white">MARCUS VANCE</p>
+<p class="font-caption text-caption text-silver-mist">World Champion of Culinary Arts</p>
+</div>
+</div>
+</div>
+<!-- Decorative Gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-pitch-black via-transparent to-transparent opacity-60 pointer-events-none"></div>
+</header>
+<!-- Trending Section -->
+<section class="py-section-gap bg-pitch-black">
+<div class="px-layout-margin mb-xl flex justify-between items-end">
+<h2 class="font-display-lg text-headline-lg text-white">Trending Classes</h2>
+<div class="flex gap-sm">
+<button class="p-sm bg-deep-slate rounded-full border border-iron-gray hover:bg-iron-gray transition-colors" id="prevBtn">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-sm bg-deep-slate rounded-full border border-iron-gray hover:bg-iron-gray transition-colors" id="nextBtn">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="px-layout-margin">
+<div class="flex overflow-x-auto gap-lg hide-scrollbar scroll-smooth pb-lg" id="carousel">
+<!-- Class Card 1 -->
+<div class="min-w-[300px] md:min-w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded-[12px] mb-md aspect-[4/5]">
+<img alt="Culinary Masterclass" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="A cinematic, high-production thumbnail of a master chef preparing a gourmet dish. The setting is a professional, dark kitchen with sharp lighting focusing on the textures of the food. The color palette consists of deep blacks and warm charcoal tones, accented by the natural colors of fresh ingredients, maintaining a modern and premium visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF2ffw9LpMCxQVBO-_PpeqCcXijB4pYHft-AnBNwOyXR0kPIIZdaKHLVPnQimGiDsAGapnEyMg7s1kTTLqrDfqjB3H-Mu-kmZ_xaRorm6f9fYhuXLgNmkhkLDIu-EGl0f3XfTrLtGXjnMViPFJWWKDo5JEgxILUhzXSjO0tV2jIGZRSVWIVCUBDi6uxtiBTzckXOGXlk3A5iFtwCnnzuHv4JK_YADwx8bXYGl_a4ZJlJJ6f0-hdfuVTaXLYjQan1bevuYuom08AYeT"/>
+<div class="absolute inset-0 bg-pitch-black/20 group-hover:bg-pitch-black/0 transition-colors"></div>
+</div>
+<p class="font-label-md text-label-md text-action-raspberry mb-xs">COOKING</p>
+<h3 class="font-headline-sm text-headline-sm text-white mb-xs group-hover:text-action-raspberry transition-colors">Modern French Techniques</h3>
+<p class="font-body-sm text-body-sm text-silver-mist">with Thomas Keller</p>
+</div>
+<!-- Class Card 2 -->
+<div class="min-w-[300px] md:min-w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded-[12px] mb-md aspect-[4/5]">
+<img alt="Filmmaking Masterclass" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="A striking portrait of a filmmaker looking through a high-end camera lens in a moody studio. The scene is illuminated by dim, focused light that creates intense shadows and highlights. The aesthetic is clean and cinematic, using charcoal and pitch black tones with professional minimalist details that represent the art of storytelling and direction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-EaBM5_D08-TkJUde3X0qrHIVTqiNAXdLYXfRBJ4xxWh2KcRMpmRhKrHw-gt2_wbRyARCo6-_5qakIaZzktbfW-xkAylEYTQkqzljYadNlmiQeGtZhkaU5HsWSJBMpH9LEROQMekO3KGQcy8fHaVDhOWcxvsxSbNSDiC2IeLsaDhVDkt9NVQJi6tG_t6XmZUwulvqhuStKwkenK4A2ZCrSsy6MuXTyWgwrzvoWJTD3mphgqW-qd09NuBx2JeaE50hYAQwnA1WAl2G"/>
+<div class="absolute inset-0 bg-pitch-black/20 group-hover:bg-pitch-black/0 transition-colors"></div>
+</div>
+<p class="font-label-md text-label-md text-action-raspberry mb-xs">FILMMAKING</p>
+<h3 class="font-headline-sm text-headline-sm text-white mb-xs group-hover:text-action-raspberry transition-colors">The Art of Storytelling</h3>
+<p class="font-body-sm text-body-sm text-silver-mist">with Martin Scorsese</p>
+</div>
+<!-- Class Card 3 -->
+<div class="min-w-[300px] md:min-w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded-[12px] mb-md aspect-[4/5]">
+<img alt="Science Masterclass" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="A focused portrait of a scientist in a futuristic, dimly lit laboratory, surrounded by glowing scientific equipment. The color palette is dominated by deep blacks and cool silver mists, with small points of white light creating a precise and professional atmosphere. The mood is curious and intellectually demanding, perfect for a high-end educational platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXs2Tll7cfbzcaJgS5PJRBVHPfieVd-ZebJg2TfJtMtm7UJPULQNokFoNslkPj1kQVFfBzvo0L2BmAoV_ZUP2a7B2FEh2Rs31pkUvEE0D0JaK-2BOJiLE4EPpsX4-XLUUkyOZGDAjJGLDx2Q9oEtoV6jNGIKVdrY0N8XPGyghnIjUD3f6yol7Yo6EfrvUz6DnJXL-3h_WZTdhWo2UbwNaphAHUd8sKurLRo7iZxj4WW8bA4Hs7STIPvftXtEBkFS0f7W2AS9gjK0lp"/>
+<div class="absolute inset-0 bg-pitch-black/20 group-hover:bg-pitch-black/0 transition-colors"></div>
+</div>
+<p class="font-label-md text-label-md text-action-raspberry mb-xs">SCIENCE</p>
+<h3 class="font-headline-sm text-headline-sm text-white mb-xs group-hover:text-action-raspberry transition-colors">Scientific Thinking</h3>
+<p class="font-body-sm text-body-sm text-silver-mist">with Neil deGrasse Tyson</p>
+</div>
+<!-- Class Card 4 -->
+<div class="min-w-[300px] md:min-w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded-[12px] mb-md aspect-[4/5]">
+<img alt="Music Masterclass" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" data-alt="A close-up of a musician's hands performing on a grand piano in a darkened concert hall. The lighting is dramatic, focused on the interaction between the hands and the ivory keys, casting soft shadows. The overall image maintains a premium charcoal and black aesthetic with high contrast and minimalist precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkDhG0tmW0nRmoVeeONviB0Xq2xJF-63FpGgl4YYGBUPHPApYLhNXQt8Ejio6gxiOiCRz3lyaPKmVfP4OAyB2IC7YEQjRX62fgAj2SgaFZCH-3OcQUN8yeGQSRjfzUMscjmO2-1R5jdt-FF66IDCY0sATotG8wdMJfLPuv0i8uqlHVjo_dc43yiu4I8YhW0kNSRzfqc8lQBnw-xgd-0QTQtq21j_4UKC2mqsSSN7K40AjulN2HFWoVW-Ag6hWXjqqIFeqUYBjJtdUC"/>
+<div class="absolute inset-0 bg-pitch-black/20 group-hover:bg-pitch-black/0 transition-colors"></div>
+</div>
+<p class="font-label-md text-label-md text-action-raspberry mb-xs">MUSIC</p>
+<h3 class="font-headline-sm text-headline-sm text-white mb-xs group-hover:text-action-raspberry transition-colors">The Creative Process</h3>
+<p class="font-body-sm text-body-sm text-silver-mist">with Hans Zimmer</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Section -->
+<section class="py-section-gap bg-charcoal-canvas">
+<div class="container mx-auto px-layout-margin">
+<h2 class="font-display-lg text-headline-lg text-white mb-xl">Explore Categories</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Music -->
+<div class="group relative h-64 overflow-hidden rounded-lg bg-deep-slate border border-iron-gray flex items-center justify-center cursor-pointer hover:border-action-raspberry transition-colors duration-300">
+<div class="absolute inset-0 bg-pitch-black/40 group-hover:bg-pitch-black/60 transition-all"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-white mb-sm">music_note</span>
+<h4 class="font-headline-sm text-headline-sm text-white">Music</h4>
+</div>
+</div>
+<!-- Writing -->
+<div class="group relative h-64 overflow-hidden rounded-lg bg-deep-slate border border-iron-gray flex items-center justify-center cursor-pointer hover:border-action-raspberry transition-colors duration-300">
+<div class="absolute inset-0 bg-pitch-black/40 group-hover:bg-pitch-black/60 transition-all"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-white mb-sm">edit_note</span>
+<h4 class="font-headline-sm text-headline-sm text-white">Writing</h4>
+</div>
+</div>
+<!-- Business -->
+<div class="group relative h-64 overflow-hidden rounded-lg bg-deep-slate border border-iron-gray flex items-center justify-center cursor-pointer hover:border-action-raspberry transition-colors duration-300">
+<div class="absolute inset-0 bg-pitch-black/40 group-hover:bg-pitch-black/60 transition-all"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-white mb-sm">trending_up</span>
+<h4 class="font-headline-sm text-headline-sm text-white">Business</h4>
+</div>
+</div>
+<!-- Design -->
+<div class="group relative h-64 overflow-hidden rounded-lg bg-deep-slate border border-iron-gray flex items-center justify-center cursor-pointer hover:border-action-raspberry transition-colors duration-300">
+<div class="absolute inset-0 bg-pitch-black/40 group-hover:bg-pitch-black/60 transition-all"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-white mb-sm">palette</span>
+<h4 class="font-headline-sm text-headline-sm text-white">Design</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-xl bg-charcoal-canvas flex flex-col md:flex-row justify-between items-center px-layout-margin border-t border-iron-gray">
+<div class="flex flex-col gap-sm items-center md:items-start mb-lg md:mb-0">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile text-on-surface">MASTERY</span></a>
+<p class="font-body-sm text-body-sm text-silver-mist">© 2024 Mastery Platform. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Help Center</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Support</a>
+</div>
+</footer>
+<script>
+        // Simple Carousel Navigation
+        const carousel = document.getElementById('carousel');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+
+        nextBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: 400, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: -400, behavior: 'smooth' });
+        });
+
+        // Hover Micro-interactions
+        document.querySelectorAll('.group').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                // Subtle feedback handled by Tailwind group-hover
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-opacity-95', 'backdrop-blur-md');
+            } else {
+                nav.classList.remove('bg-opacity-95', 'backdrop-blur-md');
+            }
+        });
+    </script>
+</body></html>

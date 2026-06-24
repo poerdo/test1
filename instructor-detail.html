@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Marcus Vance - Mastery Culinary Arts</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700&amp;family=IBM+Plex+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#ffb2b8",
+                      "subtle-ash": "#191c21",
+                      "primary-fixed-dim": "#ffb2b8",
+                      "on-tertiary-fixed": "#231b00",
+                      "pitch-black": "#000000",
+                      "iron-gray": "#43454c",
+                      "surface-dim": "#121316",
+                      "light-steel": "#d4d5d9",
+                      "surface-container": "#1e2022",
+                      "charcoal-canvas": "#222326",
+                      "on-tertiary-fixed-variant": "#564500",
+                      "surface-bright": "#38393c",
+                      "surface-container-high": "#292a2d",
+                      "surface": "#121316",
+                      "on-error-container": "#ffdad6",
+                      "primary-container": "#e32652",
+                      "on-primary-fixed-variant": "#91002c",
+                      "graphite-base": "#0d0d0e",
+                      "surface-container-highest": "#343538",
+                      "tertiary-fixed": "#fce18b",
+                      "on-primary-container": "#ffffff",
+                      "on-background": "#e3e2e6",
+                      "error-container": "#93000a",
+                      "inverse-surface": "#e3e2e6",
+                      "action-raspberry": "#e32652",
+                      "surface-container-lowest": "#0d0e11",
+                      "surface-variant": "#343538",
+                      "surface-tint": "#ffb2b8",
+                      "secondary-container": "#d0f100",
+                      "inverse-on-surface": "#2f3033",
+                      "on-tertiary-container": "#4e3e00",
+                      "outline": "#ab888a",
+                      "tertiary-container": "#c3aa5a",
+                      "tertiary-fixed-dim": "#dfc572",
+                      "error": "#ffb4ab",
+                      "ghostly-gray": "#f4f4f5",
+                      "tertiary": "#dfc573",
+                      "secondary-fixed-dim": "#b6d300",
+                      "primary-fixed": "#ffdadb",
+                      "on-surface": "#e3e2e6",
+                      "on-error": "#690005",
+                      "outline-variant": "#5b3f41",
+                      "interactive-lime": "#dcff00",
+                      "secondary-fixed": "#d0f100",
+                      "silver-mist": "#9ea0a9",
+                      "on-secondary-fixed-variant": "#404c00",
+                      "highlight-gold": "#eed37f",
+                      "on-primary-fixed": "#40000f",
+                      "secondary": "#ffffff",
+                      "on-surface-variant": "#e4bdbf",
+                      "on-secondary": "#2c3400",
+                      "deep-slate": "#272c33",
+                      "inverse-primary": "#be003d",
+                      "on-primary": "#67001d",
+                      "background": "#121316",
+                      "surface-container-low": "#1a1b1e",
+                      "on-secondary-fixed": "#181e00",
+                      "on-tertiary": "#3c2f00",
+                      "on-secondary-container": "#5c6b00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "unit": "4px",
+                      "section-gap": "64px",
+                      "xxl": "48px",
+                      "xl": "32px",
+                      "layout-margin": "48px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "display-lg": ["Anton"],
+                      "accent-serif": ["IBM Plex Serif"],
+                      "display-xl": ["Anton"],
+                      "body-sm": ["Inter"],
+                      "caption": ["Inter"],
+                      "display-lg-mobile": ["Anton"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-sm": ["22px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "42px", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "58px", "letterSpacing": "-0.03em", "fontWeight": "400"}],
+                      "accent-serif": ["64px", {"lineHeight": "70px", "fontWeight": "400"}],
+                      "display-xl": ["80px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "caption": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #e3e2e6;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .cinematic-gradient {
+            background: linear-gradient(90deg, #000000 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-pitch-black">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-layout-margin h-20 z-50 bg-pitch-black dark:bg-pitch-black border-b border-iron-gray">
+<div class="flex items-center gap-xl">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tighter">MASTERY</span></a>
+<div class="hidden md:flex gap-lg">
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="library.html">Library</a>
+<a class="font-label-md text-label-md text-secondary font-bold hover:text-secondary transition-colors" href="javascript:void(0)"href="class-detail.html">Classes</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="instructor-detail.html">Instructors</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)">Enterprise</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-silver-mist cursor-pointer" data-icon="account_circle">account_circle</span>
+<button class="bg-action-raspberry text-on-primary-container font-label-md text-label-md px-lg py-sm rounded-[8px] active:opacity-80 transition-opacity"onclick="window.location.href='membership-plans.html'">Join Now</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[921px] w-full overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Marcus Vance Hero Portrait" class="w-full h-full object-cover object-right grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A cinematic, high-contrast portrait of chef Marcus Vance, a world champion of culinary arts, standing confidently in a professional kitchen. He wears a sharp white chef jacket, his arms crossed, looking intensely at the camera. The background is softly blurred with warm embers of a grill and industrial steel surfaces. The lighting is dramatic and low-key, emphasizing the texture of his jacket and the authoritative, master-level mood of the scene. Deep blacks and charcoal tones dominate the edges, fading into a center light source." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRgpCk7EGx_k9qJ6q6LY2Y2ixv4BuM4VSy3YvQ4z3dpxLkZpmg_lorVsdSyz_Rsoju6fcvCWmMtPcnP8iJ7H5LHtSN7FewQVHAiwAo3-7k7HYgol2lWjOcdJvFzAT5nJcZbM6G4_Y-FDfrUIaovfre1Es2p2UdsO6ax6nmAaCivWZ3mn5zfy8fGs7VmJIuBdQYtkb0mZpeXmtTdXRa1ALxSYx0_LDjz7zYBWbNFiXkKmDNGGRpJw4Q2aUE7wh2VF5z8VM4-WLJQ_Cl"/>
+<div class="absolute inset-0 cinematic-gradient"></div>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-pitch-black to-transparent"></div>
+</div>
+<div class="relative z-10 px-layout-margin w-full max-w-7xl mx-auto">
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-action-raspberry tracking-widest uppercase">World Champion of Culinary Arts</span>
+<h1 class="font-display-xl text-display-xl leading-none text-white max-w-2xl">MARCUS VANCE</h1>
+<div class="flex gap-md mt-lg">
+<button class="bg-action-raspberry text-white font-label-md text-label-md px-xxl py-md rounded-[8px] flex items-center gap-sm hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                            Start Learning
+                        </button>
+<button class="bg-charcoal-canvas border border-white text-white font-label-md text-label-md px-xxl py-md rounded-none hover:bg-white hover:text-pitch-black transition-colors">
+                            Watch Trailer
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Biography Section -->
+<section class="py-section-gap px-layout-margin max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-xxl items-start">
+<div class="md:col-span-5 scroll-reveal">
+<h2 class="font-headline-lg text-headline-lg mb-lg">The Architecture of Flavor</h2>
+<div class="flex flex-col gap-md">
+<p class="font-body-lg text-body-lg text-silver-mist">Marcus Vance doesn't just cook; he engineers sensory experiences. With three Michelin stars and a World Culinary Cup to his name, Vance has spent three decades redefining modern gastronomy.</p>
+<p class="font-body-md text-body-md text-silver-mist leading-relaxed">In this exclusive Masterclass, Marcus strips away the mystery of high-end cooking to show you how to master heat, texture, and the psychological impact of plating. You'll learn the techniques that built his global empire, from the humble stock to the complex molecular structures of his signature dishes.</p>
+</div>
+<div class="mt-xl grid grid-cols-2 gap-lg">
+<div class="border-l border-action-raspberry pl-md">
+<div class="font-headline-md text-headline-md text-white">32</div>
+<div class="font-caption text-caption text-silver-mist uppercase tracking-widest">Lessons</div>
+</div>
+<div class="border-l border-action-raspberry pl-md">
+<div class="font-headline-md text-headline-md text-white">8h 45m</div>
+<div class="font-caption text-caption text-silver-mist uppercase tracking-widest">Total Content</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 bg-deep-slate p-xl rounded-[8px] scroll-reveal">
+<h3 class="font-headline-md text-headline-md mb-lg">What You'll Achieve</h3>
+<div class="grid grid-cols-1 gap-md">
+<div class="flex items-start gap-md group">
+<div class="w-10 h-10 bg-graphite-base flex items-center justify-center rounded-full shrink-0 group-hover:bg-action-raspberry transition-colors">
+<span class="material-symbols-outlined text-white" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-white mb-xs">Advanced Heat Management</p>
+<p class="font-body-sm text-body-sm text-silver-mist">Master the nuance of induction vs. open flame and perfect the Maillard reaction across different proteins.</p>
+</div>
+</div>
+<div class="flex items-start gap-md group">
+<div class="w-10 h-10 bg-graphite-base flex items-center justify-center rounded-full shrink-0 group-hover:bg-action-raspberry transition-colors">
+<span class="material-symbols-outlined text-white" data-icon="science">science</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-white mb-xs">The Science of Emulsions</p>
+<p class="font-body-sm text-body-sm text-silver-mist">Learn the molecular secrets behind stable sauces that maintain texture and temperature.</p>
+</div>
+</div>
+<div class="flex items-start gap-md group">
+<div class="w-10 h-10 bg-graphite-base flex items-center justify-center rounded-full shrink-0 group-hover:bg-action-raspberry transition-colors">
+<span class="material-symbols-outlined text-white" data-icon="palette">palette</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-white mb-xs">Cinematic Plating</p>
+<p class="font-body-sm text-body-sm text-silver-mist">Utilize negative space and color theory to transform dishes into visual masterpieces.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curriculum Bento Grid -->
+<section class="py-section-gap px-layout-margin bg-charcoal-canvas">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-xxl scroll-reveal">
+<div>
+<h2 class="font-headline-lg text-headline-lg">Class Curriculum</h2>
+<p class="font-body-md text-body-md text-silver-mist">Step-by-step guidance from entry to mastery.</p>
+</div>
+<button class="text-white border-b border-white font-label-md text-label-md pb-1 hover:text-action-raspberry hover:border-action-raspberry transition-colors">View All Lessons</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Module 1 -->
+<div class="bg-graphite-base rounded-lg overflow-hidden border border-iron-gray/30 group hover:border-action-raspberry transition-all scroll-reveal">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A close-up shot of professional high-end knives being sharpened on a whetstone, with water droplets spraying in slow motion. The scene is illuminated by dramatic overhead spotlights, casting sharp shadows on the dark granite countertop. The aesthetic is ultra-modern and cinematic, emphasizing precision and the tool-centric nature of a master chef's kitchen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwubH7n4AJW13Sw2dEuuyV-TYkCg_UIMPxAEWFvj1S92bTy1YFCt1wBxvqI0cn-wN5lA1jstTkuCrgGPZJnJNIufqxTtCRi9aa5lNvpMDTQxjhyHflgO3I1X-1O1oaBwD-f_L4iMAjEOz8kQ-OgHeg48wA7rUyOC3qHItdxiMXA0eSg94dcfvL5FhaZpOdcXZeObWDte8uvYK3eTb5ISD5BC2BdVqtbWGiWHq6PI4-vbBv20yMdyw89HCi3lFzlHkM3aeWH7acIpvc"/>
+<div class="absolute inset-0 bg-pitch-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="play_circle" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<span class="absolute top-md left-md bg-pitch-black/80 text-white font-caption text-caption px-sm py-1 rounded">01</span>
+</div>
+<div class="p-lg">
+<h4 class="font-label-md text-label-md text-white mb-xs">Knife Skills &amp; Precision</h4>
+<p class="font-body-sm text-body-sm text-silver-mist">The foundation of every great dish. Mastering the grip, the stroke, and the geometry of the cut.</p>
+<div class="mt-md flex items-center justify-between">
+<span class="font-caption text-caption text-silver-mist">24 min</span>
+<span class="material-symbols-outlined text-silver-mist group-hover:text-action-raspberry" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+<!-- Module 2 -->
+<div class="bg-graphite-base rounded-lg overflow-hidden border border-iron-gray/30 group hover:border-action-raspberry transition-all scroll-reveal">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-speed photograph of fresh colorful vegetables being tossed in a heavy copper skillet over an open gas flame. The vibrant greens of asparagus and the bright oranges of bell peppers pop against the dark, moody background of the kitchen. The flame is captured with crisp detail, reflecting off the polished metal of the pan. Cinematic lighting focuses on the action and the heat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACVaWT2jC1J3bilU2JaVGzZTcLkLg4GuaIonSqP8fQlbYeAPE4WcElt9TD_mWYQSnOuI0uHV_86nen2oetSKlSay9UQ99PMxAKCQ2MRQSgwQ7kgpbPz3l_dTAZYp1F260kfAOumqs8FGg8hEO9cNfqbUkwLH-UjdyXd7wJSYAVB8xLi2XBc4QKBVwVpEGkdaT6I077nOs4ndQ9DdeVNh8--fWE7zsH9YZo1kI47iQcuslDOTqQOmPCtYxzd2ikP_o6OL_r4Hew_8ds"/>
+<div class="absolute inset-0 bg-pitch-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="play_circle" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<span class="absolute top-md left-md bg-pitch-black/80 text-white font-caption text-caption px-sm py-1 rounded">02</span>
+</div>
+<div class="p-lg">
+<h4 class="font-label-md text-label-md text-white mb-xs">The Alchemy of Sautéing</h4>
+<p class="font-body-sm text-body-sm text-silver-mist">Understanding temperature gradients and the sound of a perfect sear. Working with copper and cast iron.</p>
+<div class="mt-md flex items-center justify-between">
+<span class="font-caption text-caption text-silver-mist">42 min</span>
+<span class="material-symbols-outlined text-silver-mist group-hover:text-action-raspberry" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+<!-- Module 3 -->
+<div class="bg-graphite-base rounded-lg overflow-hidden border border-iron-gray/30 group hover:border-action-raspberry transition-all scroll-reveal">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A macro shot of a complex gourmet dish being finalized with a delicate micro-herb placement using tweezers. The plate is a dark, matte ceramic that contrasts beautifully with a vibrant red reduction sauce. The lighting is soft and directional, highlighting the intricate textures of the components. The overall mood is one of intense focus, elegance, and high-production culinary artistry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdwC--5r-6kz6ccWUcYzn_wgMtnODNdcj9ZMOl7-ZJnQn_T0pzWOF0QpEYxUvQzNjO7dH7X_pCaFKVHcLyu881ClIKaPrGOt2C9HxZXv3cR-K0YF5OXtMQg5u1EFAl-W584QBMkDR8silABfL_M5RAvz3XVsPZ4YSiQnzG1V5RdpcHKUwVNIAFUOrUrboWwUjmSfYlqB7ShwN4VNRBzQGCrVwpGxTvtaBv6fIWS13wrgnjxzSHhD1SKa_h8x6vmERuYMjgczCCJMbQ"/>
+<div class="absolute inset-0 bg-pitch-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="play_circle" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<span class="absolute top-md left-md bg-pitch-black/80 text-white font-caption text-caption px-sm py-1 rounded">03</span>
+</div>
+<div class="p-lg">
+<h4 class="font-label-md text-label-md text-white mb-xs">Architectural Plating</h4>
+<p class="font-body-sm text-body-sm text-silver-mist">Translating flavors into visual structures. Using negative space and height to create impact.</p>
+<div class="mt-md flex items-center justify-between">
+<span class="font-caption text-caption text-silver-mist">38 min</span>
+<span class="material-symbols-outlined text-silver-mist group-hover:text-action-raspberry" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky CTA Bar for focused journey -->
+<div class="fixed bottom-0 w-full bg-pitch-black/90 backdrop-blur-md py-md px-layout-margin flex justify-between items-center z-40 border-t border-iron-gray/30">
+<div class="flex items-center gap-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Small thumbnail profile of Marcus Vance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDugpomQcQtlOUg2AthzbguArmc9GM-vVckiNC4wazYYRZV-qWL2xup4xs0YDwqxMegqBhgFtDz7hA4Xs2jM7CwZr1UHtZFQ-00qTpRdSJbi0xhL-8mbul70rTHAzVGf5l1PAme-G8oXJcF2Wdfty2oEh10F8pPRJuUMhfhVkahHG2yHpvIYJL8KujwDapzo-AQG__yyvWLN_a2J8NrmH2nm62bdtQLt8nlbq02oiY6lJPfeP6rF-51UMy7SEa6rkCx1PKt8YYtdniz"/>
+<div>
+<p class="font-label-md text-label-md text-white">Culinary Arts with Marcus Vance</p>
+<p class="font-caption text-caption text-silver-mist">Annual membership required</p>
+</div>
+</div>
+<button class="bg-action-raspberry text-white font-label-md text-label-md px-xxl py-md rounded-[8px] active:scale-95 transition-all">Start Learning Now</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-charcoal-canvas dark:bg-charcoal-canvas w-full py-xl px-layout-margin flex flex-col md:flex-row justify-between items-center mb-24">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile text-on-surface">MASTERY</span></a>
+<div class="flex flex-col items-center md:items-end gap-sm mt-md md:mt-0">
+<div class="flex gap-lg">
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Help Center</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Support</a>
+</div>
+<p class="font-body-sm text-body-sm text-silver-mist mt-sm">© 2024 Mastery Platform. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal animation logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+        // Hover effect for curriculum cards
+        document.querySelectorAll('.bg-graphite-base').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>

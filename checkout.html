@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700;800&amp;family=IBM+Plex+Serif:ital@0;1&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #000000;
+            color: #e3e2e6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paypal-gold {
+            background-color: #FFC439;
+            color: #000000;
+        }
+        .paypal-gold:hover {
+            background-color: #f2ba36;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#ffb2b8",
+                        "subtle-ash": "#191c21",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "on-tertiary-fixed": "#231b00",
+                        "pitch-black": "#000000",
+                        "iron-gray": "#43454c",
+                        "surface-dim": "#121316",
+                        "light-steel": "#d4d5d9",
+                        "surface-container": "#1e2022",
+                        "charcoal-canvas": "#222326",
+                        "on-tertiary-fixed-variant": "#564500",
+                        "surface-bright": "#38393c",
+                        "surface-container-high": "#292a2d",
+                        "surface": "#121316",
+                        "on-error-container": "#ffdad6",
+                        "primary-container": "#e32652",
+                        "on-primary-fixed-variant": "#91002c",
+                        "graphite-base": "#0d0d0e",
+                        "surface-container-highest": "#343538",
+                        "tertiary-fixed": "#fce18b",
+                        "on-primary-container": "#ffffff",
+                        "on-background": "#e3e2e6",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e3e2e6",
+                        "action-raspberry": "#e32652",
+                        "surface-container-lowest": "#0d0e11",
+                        "surface-variant": "#343538",
+                        "surface-tint": "#ffb2b8",
+                        "secondary-container": "#d0f100",
+                        "inverse-on-surface": "#2f3033",
+                        "on-tertiary-container": "#4e3e00",
+                        "outline": "#ab888a",
+                        "tertiary-container": "#c3aa5a",
+                        "tertiary-fixed-dim": "#dfc572",
+                        "error": "#ffb4ab",
+                        "ghostly-gray": "#f4f4f5",
+                        "tertiary": "#dfc573",
+                        "secondary-fixed-dim": "#b6d300",
+                        "primary-fixed": "#ffdadb",
+                        "on-surface": "#e3e2e6",
+                        "on-error": "#690005",
+                        "outline-variant": "#5b3f41",
+                        "interactive-lime": "#dcff00",
+                        "secondary-fixed": "#d0f100",
+                        "silver-mist": "#9ea0a9",
+                        "on-secondary-fixed-variant": "#404c00",
+                        "highlight-gold": "#eed37f",
+                        "on-primary-fixed": "#40000f",
+                        "secondary": "#ffffff",
+                        "on-surface-variant": "#e4bdbf",
+                        "on-secondary": "#2c3400",
+                        "deep-slate": "#272c33",
+                        "inverse-primary": "#be003d",
+                        "on-primary": "#67001d",
+                        "background": "#121316",
+                        "surface-container-low": "#1a1b1e",
+                        "on-secondary-fixed": "#181e00",
+                        "on-tertiary": "#3c2f00",
+                        "on-secondary-container": "#5c6b00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "unit": "4px",
+                        "section-gap": "64px",
+                        "xxl": "48px",
+                        "xl": "32px",
+                        "layout-margin": "48px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Anton"],
+                        "accent-serif": ["IBM Plex Serif"],
+                        "display-xl": ["Anton"],
+                        "body-sm": ["Inter"],
+                        "caption": ["Inter"],
+                        "display-lg-mobile": ["Anton"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["22px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "42px", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "58px", "letterSpacing": "-0.03em", "fontWeight": "400"}],
+                        "accent-serif": ["64px", {"lineHeight": "70px", "fontWeight": "400"}],
+                        "display-xl": ["80px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "caption": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-pitch-black font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-layout-margin h-20 z-50 bg-pitch-black border-b border-iron-gray">
+<div class="flex items-center gap-xl">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tighter uppercase">MASTERY</span></a>
+<div class="hidden md:flex gap-lg items-center">
+<a class="text-silver-mist font-label-md text-label-md hover:text-secondary transition-colors" href="javascript:void(0)"href="library.html">Library</a>
+<a class="text-silver-mist font-label-md text-label-md hover:text-secondary transition-colors" href="javascript:void(0)"href="class-detail.html">Classes</a>
+<a class="text-silver-mist font-label-md text-label-md hover:text-secondary transition-colors" href="javascript:void(0)"href="instructor-detail.html">Instructors</a>
+<a class="text-silver-mist font-label-md text-label-md hover:text-secondary transition-colors" href="javascript:void(0)">Enterprise</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="bg-action-raspberry text-on-primary-container px-lg py-sm rounded-lg font-label-md text-label-md active:opacity-80 transition-opacity"onclick="window.location.href='membership-plans.html'">Join Now</button>
+<span class="material-symbols-outlined text-silver-mist cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+<main class="min-h-screen pt-32 pb-section-gap bg-pitch-black">
+<!-- Header Section -->
+<header class="max-w-7xl mx-auto px-layout-margin text-center mb-xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-xl text-on-surface uppercase mb-md">COMPLETE YOUR MASTERY JOURNEY</h1>
+<div class="flex items-center justify-center gap-sm text-silver-mist">
+<span class="material-symbols-outlined text-interactive-lime" data-icon="lock">lock</span>
+<span class="font-label-md uppercase tracking-widest">SECURE GLOBAL CHECKOUT</span>
+</div>
+</header>
+<!-- Checkout Layout -->
+<section class="max-w-7xl mx-auto px-layout-margin grid grid-cols-1 lg:grid-cols-12 gap-xxl items-start">
+<!-- Left Column: Checkout Summary -->
+<div class="lg:col-span-5 space-y-lg">
+<div class="bg-deep-slate rounded-xl p-xl border border-iron-gray/30">
+<h3 class="font-headline-sm text-on-surface mb-lg">Order Summary</h3>
+<div class="space-y-md border-b border-iron-gray/30 pb-lg">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-bold text-on-surface">Duo Plan</p>
+<p class="text-body-sm text-silver-mist">Unlimited access for 2 devices</p>
+</div>
+<span class="font-bold text-on-surface">$20.00</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-silver-mist">Billing Frequency</span>
+<span class="text-on-surface">Monthly</span>
+</div>
+</div>
+<div class="py-lg space-y-md border-b border-iron-gray/30">
+<div class="flex justify-between text-body-sm">
+<span class="text-silver-mist">Subtotal</span>
+<span class="text-on-surface">$20.00</span>
+</div>
+<div class="flex justify-between text-body-sm">
+<span class="text-silver-mist">Estimated Tax (Global)</span>
+<span class="text-on-surface">$0.00</span>
+</div>
+</div>
+<div class="pt-lg flex justify-between items-baseline">
+<span class="font-headline-sm text-on-surface">Total</span>
+<div class="text-right">
+<p class="font-display-lg text-on-surface leading-none">$20.00</p>
+<p class="text-[10px] text-silver-mist uppercase mt-1 tracking-widest">USD (Equivalent in local currency)</p>
+</div>
+</div>
+</div>
+<!-- Global Indicators -->
+<div class="bg-surface-container rounded-lg p-lg border border-iron-gray/30 flex items-center justify-between">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-silver-mist" data-icon="public">public</span>
+<span class="text-body-sm text-silver-mist">Worldwide Currency Support</span>
+</div>
+<div class="flex gap-sm opacity-60">
+<span class="material-symbols-outlined text-on-surface text-[20px]" data-icon="payments">payments</span>
+<span class="material-symbols-outlined text-on-surface text-[20px]" data-icon="currency_exchange">currency_exchange</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Payment Section -->
+<div class="lg:col-span-7 space-y-lg">
+<div class="bg-charcoal-canvas rounded-xl p-xl border border-iron-gray/30">
+<h3 class="font-headline-sm text-on-surface mb-lg">Payment Method</h3>
+<!-- PayPal Express Checkout -->
+<div class="mb-xxl">
+<button class="paypal-gold w-full py-4 rounded-full flex items-center justify-center gap-md transition-all font-bold text-lg mb-md">
+<svg class="h-6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.32a.641.641 0 0 1 .633-.54h7.19c2.316 0 4.103.493 5.305 1.464.912.735 1.442 1.83 1.575 3.256.24 2.585-1.28 4.41-4.52 5.424l-.174.053-.133.676-.563 2.875-.126.634a.641.641 0 0 1-.633.515h-1.68l.685-3.486a.641.641 0 0 0-.633-.765h-2.18l-1.04 5.312a.641.641 0 0 1-.633.54z" fill="#003087"></path>
+<path d="M12.767 2.78h-7.19a.641.641 0 0 0-.633.54L1.84 20.597a.641.641 0 0 0 .633.74h4.606l1.248-6.38.127-.635a.641.641 0 0 1 .633-.514h1.68l.685-3.486a.641.641 0 0 0-.633-.765h-2.18l.848-4.32a.641.641 0 0 1 .633-.54h7.19c1.69 0 3.03.354 4 1.053.485.348.863.812 1.124 1.38.163-.105.32-.22.474-.344.912-.735 1.442-1.83 1.575-3.256.24-2.585-1.28-4.41-4.52-5.424C17.11 3.273 15.11 2.78 12.767 2.78z" fill="#009cde"></path>
+</svg>
+<span class="tracking-tight italic text-[#253b80]">Pay with </span>
+<span class="tracking-tight italic text-[#009cde]">PayPal</span>
+</button>
+<div class="flex items-center gap-md text-silver-mist">
+<div class="flex-grow h-px bg-iron-gray/30"></div>
+<span class="text-caption uppercase tracking-widest font-bold">Or use credit card</span>
+<div class="flex-grow h-px bg-iron-gray/30"></div>
+</div>
+</div>
+<!-- Card Details -->
+<form class="space-y-lg">
+<div>
+<label class="block font-label-md text-silver-mist mb-sm uppercase tracking-wider">Cardholder Name</label>
+<input class="w-full bg-graphite-base border border-iron-gray/30 rounded-lg p-md text-on-surface focus:border-action-raspberry focus:ring-0 transition-all outline-none" placeholder="Name as on card" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-silver-mist mb-sm uppercase tracking-wider">Card Number</label>
+<div class="relative">
+<input class="w-full bg-graphite-base border border-iron-gray/30 rounded-lg p-md text-on-surface focus:border-action-raspberry focus:ring-0 transition-all outline-none pr-xxl" placeholder="0000 0000 0000 0000" type="text"/>
+<div class="absolute right-md top-1/2 -translate-y-1/2 flex gap-sm">
+<span class="material-symbols-outlined text-silver-mist" data-icon="credit_card">credit_card</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-lg">
+<div>
+<label class="block font-label-md text-silver-mist mb-sm uppercase tracking-wider">Expiry Date</label>
+<input class="w-full bg-graphite-base border border-iron-gray/30 rounded-lg p-md text-on-surface focus:border-action-raspberry focus:ring-0 transition-all outline-none" placeholder="MM/YY" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-silver-mist mb-sm uppercase tracking-wider">CVC/CVV</label>
+<input class="w-full bg-graphite-base border border-iron-gray/30 rounded-lg p-md text-on-surface focus:border-action-raspberry focus:ring-0 transition-all outline-none" placeholder="123" type="password"/>
+</div>
+</div>
+<button class="w-full bg-action-raspberry text-on-primary-container py-xl rounded-lg font-label-md text-label-md uppercase tracking-widest hover:brightness-110 active:scale-[0.98] transition-all shadow-[0_0_30px_rgba(227,38,82,0.2)]">Complete Secure Purchase</button>
+</form>
+<p class="text-center text-caption text-silver-mist mt-lg">
+By completing your purchase, you agree to our Terms of Service and Privacy Policy. Your subscription will renew automatically.
+</p>
+</div>
+</div>
+</section>
+<!-- Secure Checkout Trust Section -->
+<section class="max-w-7xl mx-auto px-layout-margin mt-section-gap mb-xxl">
+<div class="bg-surface-container-low rounded-xl p-xxl border border-iron-gray/20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-highlight-gold text-[40px] mb-md" data-icon="verified_user">verified_user</span>
+<h4 class="font-headline-sm text-on-surface mb-sm">Bank-Level Security</h4>
+<p class="text-body-sm text-silver-mist">Your payment is secured with 256-bit AES encryption. We never store your full card details.</p>
+</div>
+<div class="flex flex-col items-center text-center border-x border-iron-gray/10 px-xl">
+<span class="material-symbols-outlined text-highlight-gold text-[40px] mb-md" data-icon="language">language</span>
+<h4 class="font-headline-sm text-on-surface mb-sm">Global Support</h4>
+<p class="text-body-sm text-silver-mist">Accepting 130+ currencies and local payment methods for a seamless experience anywhere.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-highlight-gold text-[40px] mb-md" data-icon="headset_mic">headset_mic</span>
+<h4 class="font-headline-sm text-on-surface mb-sm">24/7 Assistance</h4>
+<p class="text-body-sm text-silver-mist">Need help with your purchase? Our specialized billing team is available around the clock.</p>
+</div>
+</div>
+<div class="mt-xl pt-lg border-t border-iron-gray/10 flex flex-wrap justify-center gap-xl grayscale opacity-50">
+<img alt="SSL Secure" class="h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdawdaZBkEdUXQvYRxyqu03e6i6GDkEuLf-ef5J0BJyrxUYulJDYv4Ks_vANVa91YFhabyOTARM1KN-3DKfNPkT43AURu1-zgw2lJF-L_QLTekYWv2zxmf4bJQRkd57yZ8NbrWHdHINcXrtL6mX4yuRMR4lPnkw8pXstvljUePeUb7AKJ-a-RBJXFUKoUVTx0ieZBY-xKxN36CznsOilAN1D6Y50eetzPfrgALucNd8koEj6HXKuHNneisO2-8QajEBCyfdcd16i_N"/>
+<img alt="Visa" class="h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjtr9EIqyaYh_jMt9Xvbk_4-WsP09kwjDD38Oy2wQ71F7i2AeP2fAcC4tCjP1cG1iC_8IVzgR2-5-ywFfru6EPQoTU4kjmzrU33-7Z23qIot5SGnPtGJ6je6m0chC75SxRfq0a52xHoPDWZSyinHbCxQD8PCYM9hvyypscIRZoIztE-Zyfa0APG_sb0OmX9Y6mjBxyfPZCOQmFeexa9d6k-jGrgZkUpvMCtIeRAt7ZTZS5C5RGVHZDdnozTfya_I-q8mGLCxJsD0zF"/>
+<img alt="Mastercard" class="h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7athsmdfp78qSptYEBI_eivoTp2pOeaclHWZqAbaoexOvyS9I-sr6Vr18_rkWDoC0wExCyQYk-iuFOsR7pThHevo5RqXVwBI3jn4UgwrhzjOvdsWElimZD4Jvd2P14u7F3Ni3O9Q-6XOKREZQ4vToI7WQm10P88_XZJx1-sXfpPi-6yEWUWdVNnblqX6lUZKPdPt0C-ybaTgxc3gBg_3g1LPRf_PfzbU2_CaY9NQMWjTXgAfr0iUb9gJt7NS_2__ba5xc8yEhxWDz"/>
+<img alt="Amex" class="h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBru9r6u_eO1wpumIUqsCYBh4o4-WRLmMf2mB6OcTRRi6jIzbYaisr0WI5-t1qXSWCX16Sn4hhfCseAi9tIQPP1GXn898uERhc-kRVXn9Ap3sjnIApYIqrNPsg3YcxT7IRzjMmczl9cGWyPk034fezl4CY3l_QIuu5J3HaxsQgJrpcuSyJZhS1OJCi2TX88vuFRNk-o8Lv_3TPaat_RHflVEZNnmvqffgx6oQznp1CRZvlekfO7z16oY9mJ_KSfV0qo4ZS0NS-ykRPi"/>
+<img alt="PCI DSS" class="h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5Eo0iQfEHk9kjK5qS7O3Nuav0tNnKtJPEvqCnsOnRyGytMnA9O9QsoD4DbfV3ztsCabu0elfwFNIHVzkureBaqTD64N32izsKGqCWjyUTsCLanToKEYPUlriGDVbqqb-Ezrk0BjoD2Umu_FhKQSupTIqNHDqUzLZ14Uboen69BpgIt-NlzxFWjEIdgV5OKhdvorAvoFOLU4owWWxUGmNZAYKlnUNgwrupfXsH1LLZTu2I7SzpKFW713NpU39ogYDKX4EaqQ7T50xY"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-charcoal-canvas w-full py-xl px-layout-margin flex flex-col md:flex-row justify-between items-center border-t border-iron-gray/30">
+<div class="mb-lg md:mb-0">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile text-on-surface uppercase tracking-tighter">MASTERY</span></a>
+</div>
+<div class="flex flex-col items-center md:items-end gap-md">
+<div class="flex gap-lg">
+<a class="text-silver-mist font-body-sm hover:text-action-raspberry transition-colors" href="javascript:void(0)">Terms of Service</a>
+<a class="text-silver-mist font-body-sm hover:text-action-raspberry transition-colors" href="javascript:void(0)">Privacy Policy</a>
+<a class="text-silver-mist font-body-sm hover:text-action-raspberry transition-colors" href="javascript:void(0)">Help Center</a>
+<a class="text-silver-mist font-body-sm hover:text-action-raspberry transition-colors" href="javascript:void(0)">Support</a>
+</div>
+<p class="text-silver-mist font-body-sm">© 2024 Mastery Platform. All rights reserved.</p>
+</div>
+</footer>
+<script>
+    // Payment UI Interactions
+    const paypalBtn = document.querySelector('.paypal-gold');
+    paypalBtn.addEventListener('click', () => {
+        paypalBtn.classList.add('opacity-80', 'scale-[0.98]');
+        setTimeout(() => {
+            paypalBtn.classList.remove('opacity-80', 'scale-[0.98]');
+        }, 150);
+    });
+</script>
+</body></html>

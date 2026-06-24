@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700;800&amp;family=IBM+Plex+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#ffb2b8",
+                        "subtle-ash": "#191c21",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "on-tertiary-fixed": "#231b00",
+                        "pitch-black": "#000000",
+                        "iron-gray": "#43454c",
+                        "surface-dim": "#121316",
+                        "light-steel": "#d4d5d9",
+                        "surface-container": "#1e2022",
+                        "charcoal-canvas": "#222326",
+                        "on-tertiary-fixed-variant": "#564500",
+                        "surface-bright": "#38393c",
+                        "surface-container-high": "#292a2d",
+                        "surface": "#121316",
+                        "on-error-container": "#ffdad6",
+                        "primary-container": "#e32652",
+                        "on-primary-fixed-variant": "#91002c",
+                        "graphite-base": "#0d0d0e",
+                        "surface-container-highest": "#343538",
+                        "tertiary-fixed": "#fce18b",
+                        "on-primary-container": "#ffffff",
+                        "on-background": "#e3e2e6",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e3e2e6",
+                        "action-raspberry": "#e32652",
+                        "surface-container-lowest": "#0d0e11",
+                        "surface-variant": "#343538",
+                        "surface-tint": "#ffb2b8",
+                        "secondary-container": "#d0f100",
+                        "inverse-on-surface": "#2f3033",
+                        "on-tertiary-container": "#4e3e00",
+                        "outline": "#ab888a",
+                        "tertiary-container": "#c3aa5a",
+                        "tertiary-fixed-dim": "#dfc572",
+                        "error": "#ffb4ab",
+                        "ghostly-gray": "#f4f4f5",
+                        "tertiary": "#dfc573",
+                        "secondary-fixed-dim": "#b6d300",
+                        "primary-fixed": "#ffdadb",
+                        "on-surface": "#e3e2e6",
+                        "on-error": "#690005",
+                        "outline-variant": "#5b3f41",
+                        "interactive-lime": "#dcff00",
+                        "secondary-fixed": "#d0f100",
+                        "silver-mist": "#9ea0a9",
+                        "on-secondary-fixed-variant": "#404c00",
+                        "highlight-gold": "#eed37f",
+                        "on-primary-fixed": "#40000f",
+                        "secondary": "#ffffff",
+                        "on-surface-variant": "#e4bdbf",
+                        "on-secondary": "#2c3400",
+                        "deep-slate": "#272c33",
+                        "inverse-primary": "#be003d",
+                        "on-primary": "#67001d",
+                        "background": "#121316",
+                        "surface-container-low": "#1a1b1e",
+                        "on-secondary-fixed": "#181e00",
+                        "on-tertiary": "#3c2f00",
+                        "on-secondary-container": "#5c6b00"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "unit": "4px",
+                        "section-gap": "64px",
+                        "xxl": "48px",
+                        "xl": "32px",
+                        "layout-margin": "48px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Anton"],
+                        "accent-serif": ["IBM Plex Serif"],
+                        "display-xl": ["Anton"],
+                        "body-sm": ["Inter"],
+                        "caption": ["Inter"],
+                        "display-lg-mobile": ["Anton"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["22px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "42px", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "58px", "letterSpacing": "-0.03em", "fontWeight": "400"}],
+                        "accent-serif": ["64px", {"lineHeight": "70px", "fontWeight": "400"}],
+                        "display-xl": ["80px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "caption": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #000000;
+            color: #e3e2e6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .inset-border-focus {
+            box-shadow: inset 0 0 0 2px #949aa4;
+        }
+        .inset-border-hover {
+            box-shadow: inset 0 0 0 2px #43454c;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0d0d0e;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #43454c;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full bg-pitch-black border-b border-iron-gray flex justify-between items-center px-layout-margin h-20 z-50">
+<div class="flex items-center gap-10">
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tighter">MASTERY</span></a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="library.html">Library</a>
+<a class="font-label-md text-label-md text-secondary font-bold" href="javascript:void(0)"href="class-detail.html">Classes</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)"href="instructor-detail.html">Instructors</a>
+<a class="font-label-md text-label-md text-silver-mist hover:text-secondary transition-colors" href="javascript:void(0)">Enterprise</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-primary-container text-on-primary-container font-label-md px-6 py-3 rounded-lg active:opacity-80 transition-opacity"onclick="window.location.href='membership-plans.html'">Join Now</button>
+<span class="material-symbols-outlined text-silver-mist cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative w-full aspect-video md:aspect-[21/9] bg-charcoal-canvas overflow-hidden group">
+<img alt="Modern French Techniques" class="w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A cinematic, high-contrast close-up of a professional chef's hands meticulously plating a contemporary French dish in a dimly lit, high-end kitchen. The lighting is dramatic and focused, highlighting the steam rising from the plate and the metallic sheen of the culinary tools. Deep blacks and charcoal tones dominate the background, emphasizing the precision and artistry of 'Modern French Techniques'." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUKAu2rto-_29FkUQoa290wRA7IRu5NahTrF21y-VeJQarU1z3BKLU9zjBpdzWBvjPNyNkHchUHEPCeWeK1Y772yKCVjxq-7yZKv12_MA7X2baLQbx38wUN69wwOy0tl99a3hKOqNQQvd_QxBDEjK9krct6esvH_q7ByYETKn9rH2BfHZoQGf5KqgKYgfkOsw5559lvxOX0IwTeQQAd88NFK-7ZEM7CI9esdzc2095jaI15QEXpHmPn4XGL-7gGCxT73-OtOIiP2De"/>
+<div class="absolute inset-0 flex flex-col justify-center items-center gap-md">
+<button class="w-24 h-24 rounded-full bg-interactive-lime text-pitch-black flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-transform duration-300">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<div class="text-center px-layout-margin max-w-4xl">
+<h1 class="font-display-xl text-display-lg-mobile md:text-display-xl text-white mb-2 uppercase tracking-tighter">Modern French Techniques</h1>
+<p class="font-body-lg text-body-lg text-silver-mist">Master the precision, rigor, and innovation of contemporary French culinary arts.</p>
+</div>
+</div>
+</section>
+<!-- Content Shell -->
+<section class="max-w-7xl mx-auto px-layout-margin py-section-gap grid grid-cols-1 md:grid-cols-12 gap-lg items-start">
+<!-- Main Content Area -->
+<div class="md:col-span-8">
+<div class="mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Course Curriculum</h2>
+<p class="text-silver-mist mb-lg">Step into the kitchen with Master Chef Jean-Claude as he demystifies the fundamental pillars of modern gastronomy over 18 intensive lessons.</p>
+</div>
+<!-- Lesson List -->
+<div class="space-y-unit flex flex-col gap-1">
+<!-- Lesson Item -->
+<div class="group bg-graphite-base p-md rounded-lg flex items-center gap-md border border-iron-gray/20 hover:border-interactive-lime/50 transition-all cursor-pointer">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-charcoal-canvas rounded font-headline-sm text-silver-mist group-hover:text-interactive-lime">01</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">The Foundations of Jus &amp; Stock</h4>
+<span class="text-caption text-silver-mist">24:12 mins</span>
+</div>
+<span class="material-symbols-outlined text-silver-mist group-hover:text-interactive-lime" data-icon="lock_open">lock_open</span>
+</div>
+<!-- Lesson Item -->
+<div class="group bg-graphite-base p-md rounded-lg flex items-center gap-md border border-iron-gray/20 hover:border-silver-mist/50 transition-all cursor-pointer">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-charcoal-canvas rounded font-headline-sm text-silver-mist">02</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Modern Emulsions: Beyond Hollandaise</h4>
+<span class="text-caption text-silver-mist">18:45 mins</span>
+</div>
+<span class="material-symbols-outlined text-silver-mist" data-icon="lock">lock</span>
+</div>
+<!-- Lesson Item -->
+<div class="group bg-graphite-base p-md rounded-lg flex items-center gap-md border border-iron-gray/20 hover:border-silver-mist/50 transition-all cursor-pointer">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-charcoal-canvas rounded font-headline-sm text-silver-mist">03</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Precise Vegetable Glazing</h4>
+<span class="text-caption text-silver-mist">32:10 mins</span>
+</div>
+<span class="material-symbols-outlined text-silver-mist" data-icon="lock">lock</span>
+</div>
+<!-- Lesson Item -->
+<div class="group bg-graphite-base p-md rounded-lg flex items-center gap-md border border-iron-gray/20 hover:border-silver-mist/50 transition-all cursor-pointer">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-charcoal-canvas rounded font-headline-sm text-silver-mist">04</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Sous-Vide: Texture &amp; Temperature</h4>
+<span class="text-caption text-silver-mist">45:00 mins</span>
+</div>
+<span class="material-symbols-outlined text-silver-mist" data-icon="lock">lock</span>
+</div>
+<!-- Lesson Item -->
+<div class="group bg-graphite-base p-md rounded-lg flex items-center gap-md border border-iron-gray/20 hover:border-silver-mist/50 transition-all cursor-pointer">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-charcoal-canvas rounded font-headline-sm text-silver-mist">05</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">The Art of the Baste</h4>
+<span class="text-caption text-silver-mist">21:30 mins</span>
+</div>
+<span class="material-symbols-outlined text-silver-mist" data-icon="lock">lock</span>
+</div>
+</div>
+<div class="mt-xl p-xl bg-deep-slate rounded-xl border-l-4 border-action-raspberry">
+<h3 class="font-headline-md text-headline-md text-white mb-sm">Exclusive Resource Included</h3>
+<p class="text-silver-mist">Download the comprehensive 120-page Course Workbook featuring exact measurements, seasonal sourcing guides, and Jean-Claude’s personal mise-en-place checklists.</p>
+</div>
+</div>
+<!-- Sidebar -->
+<aside class="md:col-span-4 sticky top-28">
+<div class="bg-deep-slate p-xl rounded-xl border border-iron-gray space-y-lg">
+<div class="flex flex-col gap-md">
+<h3 class="font-label-md text-label-md text-silver-mist uppercase tracking-widest">Class Highlights</h3>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-interactive-lime" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-md text-on-surface">5h 42m</p>
+<p class="text-caption text-silver-mist">Total Duration</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-interactive-lime" data-icon="play_circle">play_circle</span>
+<div>
+<p class="font-label-md text-on-surface">18 Lessons</p>
+<p class="text-caption text-silver-mist">Video Content</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-interactive-lime" data-icon="description">description</span>
+<div>
+<p class="font-label-md text-on-surface">12 PDF Resources</p>
+<p class="text-caption text-silver-mist">Course Workbook</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-interactive-lime" data-icon="all_inclusive">all_inclusive</span>
+<div>
+<p class="font-label-md text-on-surface">Lifetime Access</p>
+<p class="text-caption text-silver-mist">Learn at your own pace</p>
+</div>
+</div>
+</div>
+<hr class="border-iron-gray"/>
+<div class="space-y-md">
+<button class="w-full bg-action-raspberry text-white font-label-md py-4 rounded-lg hover:scale-[1.02] active:scale-95 transition-all shadow-lg">
+                            Get All-Access Pass
+                        </button>
+<p class="text-center text-caption text-silver-mist">Starts at $15/mo billed annually</p>
+</div>
+</div>
+<div class="mt-lg p-lg border border-iron-gray/30 rounded-lg text-center">
+<p class="font-body-sm text-body-sm text-silver-mist italic">"The most rigorous technique course I've ever taken. Transformative."</p>
+<p class="text-caption text-on-surface mt-sm">— Marc L., Chef de Cuisine</p>
+</div>
+</aside>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-charcoal-canvas py-xl w-full">
+<div class="flex flex-col md:flex-row justify-between items-center px-layout-margin w-full gap-lg">
+<div>
+<a href="index.html"><span class="font-display-lg text-display-lg-mobile text-on-surface">MASTERY</span></a>
+<p class="font-body-sm text-body-sm text-silver-mist mt-2">© 2024 Mastery Platform. All rights reserved.</p>
+</div>
+<div class="flex gap-lg">
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Help Center</a>
+<a class="font-body-sm text-body-sm text-silver-mist hover:text-action-raspberry transition-colors active:scale-95 duration-150" href="javascript:void(0)">Support</a>
+</div>
+</div>
+</footer>
+<!-- Sticky Mobile CTA -->
+<div class="md:hidden fixed bottom-0 left-0 w-full p-md bg-pitch-black/90 backdrop-blur-md border-t border-iron-gray z-50">
+<button class="w-full bg-action-raspberry text-white font-label-md py-4 rounded-lg shadow-xl active:scale-95 transition-transform">
+            Join Now — Unlock Class
+        </button>
+</div>
+<script>
+        // Simple micro-interaction for lesson items
+        document.querySelectorAll('.group').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                // Subtle interaction logic if needed
+            });
+        });
+    </script>
+</body></html>

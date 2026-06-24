@@ -1,0 +1,41 @@
+# Node dependencies
+**/node_modules/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Production / Builds
+**/dist/
+**/build/
+**/out/
+.gradle/
+**/bin/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Mobile / Expo / React Native
+.expo/
+*.jks
+*.p8
+*.keystore
+
+# Local Env files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
